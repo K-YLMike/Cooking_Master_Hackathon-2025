@@ -1,0 +1,6 @@
+1 Pour_Egg_Liquid
+2 Stir-Fry_Until_Set
+3 Scoop_Eggs
+4 Add_Tomatoes
+5 Pour_In_Set_Eggs
+6 Plate_Dish

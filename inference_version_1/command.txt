@@ -1,0 +1,3 @@
+cd C:\Users\11788\Desktop\hackathon2025\inference_version_1
+
+python inference.py --use_onnx --weightspath checkpoints/best_model_simple.onnx
