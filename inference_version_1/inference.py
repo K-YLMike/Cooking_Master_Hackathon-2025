@@ -25,7 +25,6 @@ parser.add_argument('--use_onnx', action='store_true', help='Use ONNX model for 
 parser.add_argument('--weightspath', type=str, required=True, help='Path to model weights (.pt or .onnx)')
 args = parser.parse_args()
 
-# 加载模型
 if args.use_onnx:
     import onnxruntime
     session = onnxruntime.InferenceSession(args.weightspath)
